@@ -1,0 +1,9 @@
+<h1>Cadastrar Cliente</h1>
+
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Salvar</button>
+</form>
+
+<a href="/clientes/listar_clientes/">Voltar para lista</a>

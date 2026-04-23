@@ -1,0 +1,11 @@
+<h1>lista de pets</h1>
+
+{% if pets %}
+    <ul>
+        {% for pet in pets %}
+            <li>{{ pet.nome }} - {{ pet.cliente.nome }} - {{ pet.raca }}</li>
+        {% endfor %}
+    </ul>
+{% else %}
+    <p>Nenhum pet cadastrado.</p>
+{% endif %}
