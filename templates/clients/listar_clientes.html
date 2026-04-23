@@ -1,0 +1,13 @@
+<h1>Lista de Clientes</h1>
+
+<a href="/clientes/criar_cliente/">Cadastrar novo cliente</a>
+
+{% if clientes %}
+    <ul>
+        {% for cliente in clientes %}
+            <li>{{ cliente.nome }} - {{ cliente.email }}</li>
+        {% endfor %}
+    </ul>
+{% else %}
+    <p>Nenhum cliente cadastrado.</p>
+{% endif %}
